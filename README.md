@@ -1,1 +1,2 @@
 # odin-recipes
+Howdy! My Name is Mark H Bush, I am new to coding web dev world. With the help of the mighty Odin and his project, I am learning new skills such as creating boiler plates, creating and modifying text and creating links within my sites. Stay tuned as I grow my skills that will hopefully pay bills.
